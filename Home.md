@@ -57,3 +57,9 @@ Você pode usar o Zyra para:
 2. Inicializar schema: `npm run db:init`
 3. Rodar em dev: `npm run dev`
 4. Produção com PM2: `npm run pm2:start`
+
+---
+
+**Zyra Wiki** • Última atualização: 11/05/2026
+
+[Home](Home) | [Instalação](Instalação) | [Configuração](Configuração) | [Comandos](Comandos) | [Banco-de-Dados](Banco-de-Dados) | [Produção](Produção) | [Troubleshooting](Troubleshooting)
