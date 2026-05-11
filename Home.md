@@ -7,6 +7,16 @@ Bem-vindo à Wiki do **Zyra**.
 O Zyra é um bot para WhatsApp focado em **automação, moderação, observabilidade e persistência de dados**.
 Ele usa Baileys como base de conexão e oferece uma arquitetura pronta para crescer com comandos, eventos e integrações.
 
+## Índice Técnico (TOC)
+
+- [O que é o projeto](#o-que-e-o-projeto)
+- [Para que pode ser usado](#para-que-pode-ser-usado)
+- [Mapa por perfil](#mapa-por-perfil)
+- [Arquitetura (visão rápida)](#arquitetura-visao-rapida)
+- [Requisitos](#requisitos)
+- [Quickstart](#quickstart)
+- [Mapa de documentação](#mapa-de-documentacao)
+
 ## O que é o projeto
 
 O Zyra é uma aplicação Node.js/TypeScript que:
@@ -27,14 +37,31 @@ Você pode usar o Zyra para:
 - **Inteligência operacional**: base de dados para métricas, relatórios e análise de uso
 - **Plataforma de extensão**: criação de novos comandos e integrações customizadas
 
-## Principais recursos
+## Mapa por perfil
 
-- Comandos modulares (fácil de manter e expandir)
-- Persistência SQL robusta (mensagens, mídia, eventos, usuários, grupos)
-- Cache e aceleração com Redis
-- Backfill para completar e normalizar dados históricos
-- Download e gestão de mídia local com metadados
-- Execução em produção com PM2
+### Trilha Dev
+
+- Comece por: [Instalação](Instalação)
+- Em seguida: [Configuração](Configuração)
+- Depois: [Comandos](Comandos) e [Eventos](Eventos)
+
+Objetivo da trilha: onboarding de desenvolvimento, criação de comandos e entendimento do pipeline de eventos.
+
+### Trilha SRE / Infra
+
+- Comece por: [Produção](Produção)
+- Em seguida: [Banco-de-Dados](Banco-de-Dados)
+- Depois: [Backfill](Backfill) e [Troubleshooting](Troubleshooting)
+
+Objetivo da trilha: operação estável, deploy seguro, monitoramento, recuperação e manutenção contínua.
+
+### Trilha Operação / Suporte
+
+- Comece por: [Troubleshooting](Troubleshooting)
+- Em seguida: [Backfill](Backfill)
+- Depois: [Persistência](Persistência)
+
+Objetivo da trilha: diagnóstico rápido de incidentes, reconciliação de dados e correções operacionais.
 
 ## Arquitetura (visão rápida)
 
@@ -51,12 +78,19 @@ Você pode usar o Zyra para:
 - Redis (opcional, recomendado)
 - PM2 (opcional, recomendado para produção)
 
-## Começando
+## Quickstart
 
 1. Configurar variáveis de ambiente no `.env`
 2. Inicializar schema: `npm run db:init`
 3. Rodar em dev: `npm run dev`
 4. Produção com PM2: `npm run pm2:start`
+
+## Mapa de documentação
+
+- Setup: [Instalação](Instalação), [Configuração](Configuração)
+- Runtime: [Comandos](Comandos), [Eventos](Eventos)
+- Dados: [Banco-de-Dados](Banco-de-Dados), [Persistência](Persistência)
+- Operação: [Produção](Produção), [Backfill](Backfill), [Troubleshooting](Troubleshooting)
 
 ---
 
