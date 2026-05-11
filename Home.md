@@ -1,5 +1,7 @@
 # Zyra Wiki
 
+[Home](Home) | [Instalação](Instalação) | [Configuração](Configuração) | [Comandos](Comandos) | [Banco-de-Dados](Banco-de-Dados) | [Produção](Produção) | [Troubleshooting](Troubleshooting)
+
 Bem-vindo à Wiki do **Zyra**.
 
 O Zyra é um bot para WhatsApp focado em **automação, moderação, observabilidade e persistência de dados**.
@@ -55,12 +57,3 @@ Você pode usar o Zyra para:
 2. Inicializar schema: `npm run db:init`
 3. Rodar em dev: `npm run dev`
 4. Produção com PM2: `npm run pm2:start`
-
-## Próximas páginas da Wiki
-
-- Instalação detalhada
-- Configuração de ambiente
-- Guia de comandos
-- Modelagem de banco
-- Operação em produção
-- Troubleshooting
